@@ -1,0 +1,6 @@
+{
+  "name": "Esther Ladies Tailor",
+  "description": "Bespoke ladies tailoring atelier, practical garment-making classes, portfolio lookbook, smart inquiry capture, and studio admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
